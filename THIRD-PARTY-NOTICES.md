@@ -11,8 +11,9 @@ Editables는 스튜디오 make editable의 작업 도구입니다. Editables 자
 FFmpeg는 FFmpeg 개발자들의 저작물이며, 아래 빌드는 `--enable-gpl --enable-version3`으로 만들어져 GNU General Public License v3(이후 버전 포함)를 따릅니다. 전문은 부록 A에 있습니다.
 
 - 소스 코드: https://ffmpeg.org/download.html · https://git.ffmpeg.org/ffmpeg.git
-- Windows x64 빌드: BtbN/FFmpeg-Builds (빌드 스크립트 https://github.com/BtbN/FFmpeg-Builds)
-  - https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-17-20-51/ffmpeg-n9.0.2-28-g669f5ab083-win64-gpl-9.0.zip (sha256 e84429075cf1b1fa9a85c5d4a5f97899145b4f6a712da02a864393203a3d5cd3)
+- Windows x64 빌드: BtbN/FFmpeg-Builds (빌드 스크립트 https://github.com/BtbN/FFmpeg-Builds), FFmpeg git 669f5ab083 (n9.0.2-28, release/9.0)
+  - 원래 배포 파일(지금은 BtbN에서 지워짐): https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-17-20-51/ffmpeg-n9.0.2-28-g669f5ab083-win64-gpl-9.0.zip (sha256 e84429075cf1b1fa9a85c5d4a5f97899145b4f6a712da02a864393203a3d5cd3)
+  - 같은 ffmpeg.exe · ffprobe.exe 보관본: https://github.com/ktk-ring/editables-releases/releases/download/tools/ffmpeg-bc3ba28dbbd5-x86_64-pc-windows-msvc-76386889.zip (sha256 7638688943750c9a8887c8291ee85fdeabf4c2a9734a81a688e3fba595cbce79)
 - macOS arm64 빌드: Martin Riedl FFmpeg Build Server (빌드 스크립트 https://git.martin-riedl.de/ffmpeg/build-script)
   - https://ffmpeg.martin-riedl.de/download/macos/arm64/1789931890_9.0.2/ffmpeg.zip (sha256 c8ed4c4e6978a03c485edbfe4e0a5dc2380f8a30bba5150531b31b094492d924)
   - https://ffmpeg.martin-riedl.de/download/macos/arm64/1789931890_9.0.2/ffprobe.zip (sha256 fcbe839537485eaee7a7a8bc5cbc0f90d53617e80943e8a5b2e31cb851197ea6)
@@ -26,6 +27,15 @@ FFmpeg는 FFmpeg 개발자들의 저작물이며, 아래 빌드는 `--enable-gpl
 - 소스 코드: https://subversion.apache.org
 - Subversion과 포함된 라이브러리(APR · APR-util · Serf · OpenSSL · Expat · zlib 등)의 라이선스 · NOTICE 전문은 설치 폴더의 `svn\Licenses`에 있습니다.
 
+## ACES 출력 변환 LUT — A.M.P.A.S. ACES License · BSD 3-Clause
+
+리니어 EXR의 ACES 1.2 · 1.3 · 2.0 출력 변환에 쓰는 LUT(앱 안 `aces/luts.bin`)는 아래 자료로 계산해 만든 것입니다 (`scripts/aces/bake-luts.py`).
+- Academy Color Encoding System (ACES) — Copyright (c) 2014-2021 Academy of Motion Picture Arts and Sciences ("A.M.P.A.S."). 라이선스 전문은 부록 C-1
+- OpenColorIO 2.6과 내장 ACES 설정(OpenColorIO-Config-ACES) — Copyright Contributors to the OpenColorIO Project. BSD 3-Clause, 전문은 부록 C-2
+- ACES 1.2 OCIO 설정 — https://github.com/colour-science/OpenColorIO-Configs (aces_1.2, A.M.P.A.S. 라이선스)
+
+Editables는 A.M.P.A.S.나 OpenColorIO 프로젝트의 보증 · 후원을 받지 않았습니다.
+
 ## 글꼴 — SIL Open Font License 1.1
 
 - Wanted Sans — Copyright 2024 The Wanted Sans Project Authors (https://github.com/wanteddev/wanted-sans)
@@ -33,7 +43,7 @@ FFmpeg는 FFmpeg 개발자들의 저작물이며, 아래 빌드는 `--enable-gpl
 
 라이선스 전문은 부록 B에 있습니다.
 
-## Rust 크레이트 (571개)
+## Rust 크레이트 (588개)
 
 앱 · 명령줄 도구 · 설치 프로그램에 컴파일되어 들어갑니다. 각 크레이트의 저작권 고지와 라이선스 전문은 링크된 저장소에 있습니다.
 MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 저장소에서 받을 수 있습니다. 여러 라이선스 중 선택할 수 있는 크레이트(`OR`)는 MIT 또는 Apache-2.0을 따릅니다.
@@ -105,6 +115,8 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [colorchoice](https://github.com/rust-cli/anstyle.git) | 1.0.5 | MIT OR Apache-2.0 |
 | [combine](https://github.com/Marwes/combine) | 4.6.9 | MIT |
 | [concurrent-queue](https://github.com/smol-rs/concurrent-queue) | 2.5.0 | Apache-2.0 OR MIT |
+| [const-random](https://github.com/tkaitchuck/constrandom) | 0.1.18 | MIT OR Apache-2.0 |
+| [const-random-macro](https://github.com/tkaitchuck/constrandom) | 0.1.16 | MIT OR Apache-2.0 |
 | [cookie](https://github.com/SergioBenitez/cookie-rs) | 0.18.2 | MIT OR Apache-2.0 |
 | [core-foundation](https://github.com/servo/core-foundation-rs) | 0.9.4 | MIT OR Apache-2.0 |
 | [core-foundation](https://github.com/servo/core-foundation-rs) | 0.10.1 | MIT OR Apache-2.0 |
@@ -138,6 +150,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [displaydoc](https://github.com/yaahc/displaydoc) | 0.2.7 | MIT OR Apache-2.0 |
 | [dlopen2](https://github.com/OpenByteDev/dlopen2) | 0.8.2 | MIT |
 | [dlopen2_derive](https://github.com/OpenByteDev/dlopen2) | 0.4.3 | MIT |
+| [dlv-list](https://github.com/sgodwincs/dlv-list-rs) | 0.5.2 | MIT OR Apache-2.0 |
 | [dom_query](https://github.com/niklak/dom_query) | 0.28.0 | MIT |
 | [downcast-rs](https://github.com/marcianx/downcast-rs) | 1.2.1 | MIT/Apache-2.0 |
 | [dpi](https://github.com/rust-windowing/winit) | 0.1.2 | Apache-2.0 AND MIT |
@@ -204,6 +217,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [gtk3-macros](https://github.com/gtk-rs/gtk3-rs) | 0.18.2 | MIT |
 | [half](https://github.com/VoidStarKat/half-rs) | 2.7.1 | MIT OR Apache-2.0 |
 | [hashbrown](https://github.com/rust-lang/hashbrown) | 0.12.3 | MIT OR Apache-2.0 |
+| [hashbrown](https://github.com/rust-lang/hashbrown) | 0.14.5 | MIT OR Apache-2.0 |
 | [hashbrown](https://github.com/rust-lang/hashbrown) | 0.15.5 | MIT OR Apache-2.0 |
 | [hashbrown](https://github.com/rust-lang/hashbrown) | 0.17.1 | MIT OR Apache-2.0 |
 | [heck](https://github.com/withoutboats/heck) | 0.4.1 | MIT OR Apache-2.0 |
@@ -271,6 +285,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [litemap](https://github.com/unicode-org/icu4x) | 0.8.3 | Unicode-3.0 |
 | [lock_api](https://github.com/Amanieu/parking_lot) | 0.4.14 | MIT OR Apache-2.0 |
 | [log](https://github.com/rust-lang/log) | 0.4.34 | MIT OR Apache-2.0 |
+| [mac-notification-sys](https://github.com/h4llow3En/mac-notification-sys) | 0.6.15 | MIT/Apache-2.0 |
 | [markup5ever](https://github.com/servo/html5ever) | 0.39.0 | MIT OR Apache-2.0 |
 | [memchr](https://github.com/BurntSushi/memchr) | 2.8.3 | Unlicense OR MIT |
 | [memoffset](https://github.com/Gilnaa/memoffset) | 0.9.1 | MIT |
@@ -286,6 +301,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [ndk-sys](https://github.com/rust-mobile/ndk) | 0.6.0+11769913 | MIT OR Apache-2.0 |
 | [new_debug_unreachable](https://github.com/mbrubeck/rust-debug-unreachable) | 1.0.6 | MIT |
 | [nom](https://github.com/rust-bakery/nom) | 8.0.0 | MIT |
+| [notify-rust](https://github.com/hoodie/notify-rust) | 4.18.2 | MIT OR Apache-2.0 |
 | [num_enum](https://github.com/illicitonion/num_enum) | 0.7.6 | BSD-3-Clause OR MIT OR Apache-2.0 |
 | [num_enum_derive](https://github.com/illicitonion/num_enum) | 0.7.6 | BSD-3-Clause OR MIT OR Apache-2.0 |
 | [num-conv](https://github.com/jhpratt/num-conv) | 0.2.2 | MIT OR Apache-2.0 |
@@ -313,6 +329,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [open](https://github.com/Byron/open-rs) | 5.4.4 | MIT |
 | [openssl-probe](https://github.com/rustls/openssl-probe) | 0.2.1 | MIT OR Apache-2.0 |
 | [option-ext](https://github.com/soc/option-ext.git) | 0.2.0 | MPL-2.0 |
+| [ordered-multimap](https://github.com/sgodwincs/ordered-multimap-rs) | 0.7.3 | MIT |
 | [ordered-stream](https://github.com/danieldg/ordered-stream) | 0.2.0 | MIT OR Apache-2.0 |
 | [os_pipe](https://github.com/oconnor663/os_pipe.rs) | 1.2.3 | MIT |
 | [osakit](https://github.com/mdevils/rust-osakit) | 0.3.1 | MIT OR Apache-2.0 |
@@ -339,6 +356,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [portable-atomic-util](https://github.com/taiki-e/portable-atomic-util) | 0.2.8 | Apache-2.0 OR MIT |
 | [potential_utf](https://github.com/unicode-org/icu4x) | 0.1.6 | Unicode-3.0 |
 | [powerfmt](https://github.com/jhpratt/powerfmt) | 0.2.1 | MIT OR Apache-2.0 |
+| [ppv-lite86](https://github.com/cryptocorrosion/cryptocorrosion) | 0.2.21 | MIT OR Apache-2.0 |
 | [precomputed-hash](https://github.com/emilio/precomputed-hash) | 0.1.1 | MIT |
 | [proc-macro-crate](https://github.com/bkchr/proc-macro-crate) | 1.3.1 | MIT OR Apache-2.0 |
 | [proc-macro-crate](https://github.com/bkchr/proc-macro-crate) | 2.0.2 | MIT OR Apache-2.0 |
@@ -353,6 +371,9 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [quote](https://github.com/dtolnay/quote) | 1.0.47 | MIT OR Apache-2.0 |
 | [r-efi](https://github.com/r-efi/r-efi) | 5.3.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | [r-efi](https://github.com/r-efi/r-efi) | 6.0.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
+| [rand](https://github.com/rust-random/rand) | 0.9.5 | MIT OR Apache-2.0 |
+| [rand_chacha](https://github.com/rust-random/rand) | 0.9.0 | MIT OR Apache-2.0 |
+| [rand_core](https://github.com/rust-random/rand) | 0.9.5 | MIT OR Apache-2.0 |
 | [raw-window-handle](https://github.com/rust-windowing/raw-window-handle) | 0.6.2 | MIT OR Apache-2.0 OR Zlib |
 | [redox_syscall](https://gitlab.redox-os.org/redox-os/syscall) | 0.5.18 | MIT |
 | [redox_users](https://gitlab.redox-os.org/redox-os/users) | 0.5.3 | MIT |
@@ -365,6 +386,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [rfd](https://github.com/PolyMeilex/rfd) | 0.16.0 | MIT |
 | [ring](https://github.com/briansmith/ring) | 0.17.14 | Apache-2.0 AND ISC |
 | [roxmltree](https://github.com/RazrFalcon/roxmltree) | 0.21.1 | MIT OR Apache-2.0 |
+| [rust-ini](https://github.com/zonyitoo/rust-ini) | 0.21.3 | MIT |
 | [rustc_version](https://github.com/djc/rustc-version-rs) | 0.4.1 | MIT OR Apache-2.0 |
 | [rustc-hash](https://github.com/rust-lang/rustc-hash) | 2.1.3 | Apache-2.0 OR MIT |
 | [rustix](https://github.com/bytecodealliance/rustix) | 1.1.5 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
@@ -439,15 +461,19 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [tauri-macros](https://github.com/tauri-apps/tauri) | 2.7.3 | Apache-2.0 OR MIT |
 | [tauri-plugin](https://github.com/tauri-apps/tauri) | 2.7.2 | Apache-2.0 OR MIT |
 | [tauri-plugin-clipboard-manager](https://github.com/tauri-apps/plugins-workspace) | 2.5.0 | Apache-2.0 OR MIT |
+| [tauri-plugin-deep-link](https://github.com/tauri-apps/plugins-workspace) | 2.6.3 | Apache-2.0 OR MIT |
 | [tauri-plugin-dialog](https://github.com/tauri-apps/plugins-workspace) | 2.8.3 | Apache-2.0 OR MIT |
 | [tauri-plugin-fs](https://github.com/tauri-apps/plugins-workspace) | 2.7.1 | Apache-2.0 OR MIT |
+| [tauri-plugin-notification](https://github.com/tauri-apps/plugins-workspace) | 2.7.0 | Apache-2.0 OR MIT |
 | [tauri-plugin-opener](https://github.com/tauri-apps/plugins-workspace) | 2.7.2 | Apache-2.0 OR MIT |
 | [tauri-plugin-process](https://github.com/tauri-apps/plugins-workspace) | 2.4.0 | Apache-2.0 OR MIT |
+| [tauri-plugin-single-instance](https://github.com/tauri-apps/plugins-workspace) | 2.5.5 | Apache-2.0 OR MIT |
 | [tauri-plugin-updater](https://github.com/tauri-apps/plugins-workspace) | 2.14.0 | Apache-2.0 OR MIT |
 | [tauri-runtime](https://github.com/tauri-apps/tauri) | 2.12.2 | Apache-2.0 OR MIT |
 | [tauri-runtime-wry](https://github.com/tauri-apps/tauri) | 2.12.2 | Apache-2.0 OR MIT |
 | [tauri-utils](https://github.com/tauri-apps/tauri) | 2.10.2 | Apache-2.0 OR MIT |
 | [tauri-winres](https://github.com/tauri-apps/winres) | 0.3.6 | MIT |
+| [tauri-winrt-notification](https://github.com/tauri-apps/winrt-notification) | 0.8.1 | MIT OR Apache-2.0 |
 | [tempfile](https://github.com/Stebalien/tempfile) | 3.27.0 | MIT OR Apache-2.0 |
 | [tendril](https://github.com/servo/html5ever) | 0.5.1 | MIT OR Apache-2.0 |
 | [thiserror](https://github.com/dtolnay/thiserror) | 1.0.69 | MIT OR Apache-2.0 |
@@ -458,6 +484,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [time](https://github.com/time-rs/time) | 0.3.55 | MIT OR Apache-2.0 |
 | [time-core](https://github.com/time-rs/time) | 0.1.9 | MIT OR Apache-2.0 |
 | [time-macros](https://github.com/time-rs/time) | 0.2.32 | MIT OR Apache-2.0 |
+| tiny-keccak | 2.0.2 | CC0-1.0 |
 | [tinystr](https://github.com/unicode-org/icu4x) | 0.8.4 | Unicode-3.0 |
 | [tinyvec](https://github.com/Lokathor/tinyvec) | 1.13.3 | Zlib OR Apache-2.0 OR MIT |
 | [tokio](https://github.com/tokio-rs/tokio) | 1.53.3 | MIT |
@@ -612,7 +639,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [zvariant_derive](https://github.com/z-galaxy/zbus/) | 5.15.1 | MIT |
 | [zvariant_utils](https://github.com/z-galaxy/zbus/) | 4.2.0 | MIT |
 
-## npm 패키지 (23개)
+## npm 패키지 (24개)
 
 화면(웹뷰)에 묶여 들어갑니다.
 
@@ -621,6 +648,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [@babel/runtime](https://github.com/babel/babel) | 7.29.10 | MIT |
 | [@react-three/fiber](https://github.com/pmndrs/react-three-fiber) | 9.8.2 | MIT |
 | [@tauri-apps/api](https://github.com/tauri-apps/tauri) | 2.12.4 | Apache-2.0 OR MIT |
+| [@tauri-apps/plugin-deep-link](https://github.com/tauri-apps/plugins-workspace) | 2.6.3 | MIT OR Apache-2.0 |
 | [@tauri-apps/plugin-dialog](https://github.com/tauri-apps/plugins-workspace) | 2.8.3 | MIT OR Apache-2.0 |
 | [@tauri-apps/plugin-opener](https://github.com/tauri-apps/plugins-workspace) | 2.7.2 | MIT OR Apache-2.0 |
 | [@tauri-apps/plugin-process](https://github.com/tauri-apps/plugins-workspace) | 2.4.0 | MIT OR Apache-2.0 |
@@ -1521,4 +1549,50 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+```
+
+## 부록 C-1. A.M.P.A.S. ACES License
+
+```
+Copyright (c) 2014-2021 Academy of Motion Picture Arts and Sciences ("A.M.P.A.S."). Portions contributed by others as indicated. All rights reserved.
+
+A world-wide, royalty-free, non-exclusive right to distribute, copy, modify, create derivatives, and use, in source and binary forms, is hereby granted, subject to acceptance of this license. Performance of any of the aforementioned acts indicates acceptance to be bound by the following terms and conditions:
+
+* Redistributions of source code must retain the above copyright notice, this list of conditions and the Disclaimer of Warranty.
+* Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the Disclaimer of Warranty in the documentation and/or other materials provided with the distribution.
+* Nothing in this license shall be deemed to grant any rights to trademarks, copyrights, patents, trade secrets or any other intellectual property of A.M.P.A.S. or any contributors, except as expressly stated herein, and neither the name of A.M.P.A.S. nor of any other contributors to this software, may be used to endorse or promote products derived from this software without specific prior written permission of A.M.P.A.S. or contributor, as appropriate.
+This license shall be governed by the laws of the State of California, and subject to the jurisdiction of the courts therein.
+
+Disclaimer of Warranty: THIS SOFTWARE IS PROVIDED BY A.M.P.A.S. AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT ARE DISCLAIMED. IN NO EVENT SHALL A.M.P.A.S., ANY CONTRIBUTORS OR DISTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+## 부록 C-2. OpenColorIO — BSD 3-Clause License
+
+```
+Copyright Contributors to the OpenColorIO Project.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
