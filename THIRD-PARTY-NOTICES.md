@@ -43,7 +43,7 @@ Editables는 A.M.P.A.S.나 OpenColorIO 프로젝트의 보증 · 후원을 받�
 
 라이선스 전문은 부록 B에 있습니다.
 
-## Rust 크레이트 (588개)
+## Rust 크레이트 (589개)
 
 앱 · 명령줄 도구 · 설치 프로그램에 컴파일되어 들어갑니다. 각 크레이트의 저작권 고지와 라이선스 전문은 링크된 저장소에 있습니다.
 MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 저장소에서 받을 수 있습니다. 여러 라이선스 중 선택할 수 있는 크레이트(`OR`)는 MIT 또는 Apache-2.0을 따릅니다.
@@ -469,6 +469,7 @@ MPL-2.0 크레이트는 수정 없이 사용하며, 소스 코드는 링크된 �
 | [tauri-plugin-process](https://github.com/tauri-apps/plugins-workspace) | 2.4.0 | Apache-2.0 OR MIT |
 | [tauri-plugin-single-instance](https://github.com/tauri-apps/plugins-workspace) | 2.5.5 | Apache-2.0 OR MIT |
 | [tauri-plugin-updater](https://github.com/tauri-apps/plugins-workspace) | 2.14.0 | Apache-2.0 OR MIT |
+| [tauri-plugin-window-state](https://github.com/tauri-apps/plugins-workspace) | 2.5.0 | Apache-2.0 OR MIT |
 | [tauri-runtime](https://github.com/tauri-apps/tauri) | 2.12.2 | Apache-2.0 OR MIT |
 | [tauri-runtime-wry](https://github.com/tauri-apps/tauri) | 2.12.2 | Apache-2.0 OR MIT |
 | [tauri-utils](https://github.com/tauri-apps/tauri) | 2.10.2 | Apache-2.0 OR MIT |
